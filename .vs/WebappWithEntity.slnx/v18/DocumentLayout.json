@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|c:\\users\\mahmu\\desktop\\backend\\webappwithentity\\webappwithentity\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|solutionrelative:webappwithentity\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|c:\\users\\mahmu\\desktop\\backend\\webappwithentity\\webappwithentity\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|solutionrelative:webappwithentity\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|c:\\users\\mahmu\\desktop\\backend\\webappwithentity\\webappwithentity\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|solutionrelative:webappwithentity\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|c:\\users\\mahmu\\desktop\\backend\\webappwithentity\\webappwithentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|solutionrelative:webappwithentity\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|c:\\users\\mahmu\\desktop\\backend\\webappwithentity\\webappwithentity\\abstraction\\iuserdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D70C202-D5FA-F58E-7955-A9E93350594C}|WebappWithEntity\\Webapp.csproj|solutionrelative:webappwithentity\\abstraction\\iuserdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "WebappWithEntity\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "WebappWithEntity\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T12:41:09.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebappWithEntity\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebappWithEntity\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAowGgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T11:40:08.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Abstraction\\IUserDbContext.cs",
+              "RelativeDocumentMoniker": "WebappWithEntity\\Abstraction\\IUserDbContext.cs",
+              "ToolTip": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Abstraction\\IUserDbContext.cs",
+              "RelativeToolTip": "WebappWithEntity\\Abstraction\\IUserDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:41:35.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebappWithEntity\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Models\\User.cs",
+              "RelativeToolTip": "WebappWithEntity\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:33:17.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Program.cs",
+              "RelativeDocumentMoniker": "WebappWithEntity\\Program.cs",
+              "ToolTip": "C:\\Users\\mahmu\\Desktop\\Backend\\WebappWithEntity\\WebappWithEntity\\Program.cs",
+              "RelativeToolTip": "WebappWithEntity\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T09:44:28.215Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
